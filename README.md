@@ -1,3 +1,9 @@
+## دانلود آخرین نسخه
+
+- [دانلود رادار ایران برای اندروید](https://github.com/aminzare121-maker/amin-radar-releases/releases/latest/download/radar-android.apk)
+- [دانلود نصب‌کنندهٔ ویندوز](https://github.com/aminzare121-maker/amin-radar-releases/releases/latest/download/Iran-Radar-Windows-Setup.zip) — نیازمند Python 3.12
+- [بارکد دانلود اندروید](https://github.com/aminzare121-maker/amin-radar-releases/releases/latest/download/android-install-qr.png)
+
 ## دانلود رادار ایران برای اندروید
 
 **[⬇ دانلود مستقیم فایل نصب اندروید (APK)](https://raw.githubusercontent.com/aminzare121-maker/amin-radar-releases/android-download/Iran-Radar-0.8.31.apk)**
