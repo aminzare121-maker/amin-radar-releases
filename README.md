@@ -1,8 +1,8 @@
 ## دانلود رادار ایران برای اندروید
 
-**[⬇ دانلود مستقیم فایل نصب اندروید (APK)](https://github.com/aminzare121-maker/amin-radar-releases/releases/download/v0.8.31-android/radar-android.apk)**
+**[⬇ دانلود مستقیم فایل نصب اندروید (APK)](https://raw.githubusercontent.com/aminzare121-maker/amin-radar-releases/android-download/Iran-Radar-0.8.31.apk)**
 
-پس از کامل‌شدن دانلود، در Chrome از ⋮ ← دانلودها فایل radar-android.apk را باز کنید. در سامسونگ می‌توانید آن را از «فایل‌های من ← دانلودها» هم باز کنید.
+پس از کامل‌شدن دانلود، در Chrome از ⋮ ← دانلودها فایل Iran-Radar-0.8.31.apk را باز کنید. در سامسونگ می‌توانید آن را از «فایل‌های من ← دانلودها» هم باز کنید.
 
 [صفحهٔ نسخه و فایل‌های انتشار](https://github.com/aminzare121-maker/amin-radar-releases/releases/tag/v0.8.31-android)
 
